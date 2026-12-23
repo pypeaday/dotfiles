@@ -1,0 +1,10 @@
+[Unit]
+Description=Homelab alert digest+triage agent (twice daily)
+
+[Timer]
+OnCalendar=*-*-* 08:00:00
+OnCalendar=*-*-* 20:00:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,6 @@
+[Unit]
+Description=Devin homelab alert digest+triage agent (08:00 + 20:00)
+
+[Service]
+Type=oneshot
+ExecStart=/home/nic/dotfiles/devin/.config/devin/scripts/alert-digest.sh

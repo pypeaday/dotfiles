@@ -1,0 +1,16 @@
+{
+  // <project-name> — lowercase, hyphens; becomes <name>.nicpayne713.workers.dev
+  "name": "PROJECT-NAME",
+  // Personal account — required: wrangler OAuth sees 6 accounts and refuses
+  // to pick non-interactively. Do not remove.
+  "account_id": "1f39a816ca049c6f8b6a971d0e56c371",
+  "compatibility_date": "2025-12-01",
+  // Explicit opt-in: with only custom-domain routes, wrangler 4 provisions
+  // NO workers.dev fallback URL. The fallback is how you verify deploys when
+  // home-LAN DNS lies (split horizon) — keep it on.
+  "workers_dev": true,
+  "assets": { "directory": "./dist" },
+  "routes": [
+    { "pattern": "PROJECT-NAME.pype.dev", "custom_domain": true }
+  ]
+}
